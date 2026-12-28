@@ -1,0 +1,12 @@
+.build/
+build/
+*.apk
+*.p12
+*.jks
+*.keystore
+pass
+*.zip
+*.csv
+*.jsonl
+*.log
+__pycache__/
